@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>خدمة احترافية: إنشاء حسابات Facebook Marketplace - Noskha Mohasana Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --fb-blue:#1877f2;
+      --wa-green:#25D366;
+      --card-bg:#f7f9fb;
+      --accent:#ffb400;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background:#eef2f7;
+      margin:0;
+      padding:24px;
+      color:#0f1720;
+      -webkit-font-smoothing:antialiased;
+    }
+    .container{
+      max-width:980px;
+      margin:0 auto;
+      background:#fff;
+      padding:28px;
+      border-radius:14px;
+      box-shadow:0 10px 30px rgba(16,24,40,0.08);
+    }
+    header{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      border-bottom:3px solid var(--fb-blue);
+      padding-bottom:12px;
+      margin-bottom:18px;
+    }
+    header img{height:42px}
+    header h1{
+      color:var(--fb-blue);
+      margin:0;
+      font-size:20px;
+    }
+    header .credit{
+      font-size:12px;
+      color:#6b7280;
+      margin-right:48px;
+    }
+    .subtitle{
+      text-align:center;
+      color:#374151;
+      margin:12px 0 20px 0;
+      font-size:15px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:18px;
+    }
+    .card{
+      background:var(--card-bg);
+      border-radius:12px;
+      padding:16px;
+      position:relative;
+      overflow:hidden;
+      transition:transform .28s cubic-bezier(.2,.9,.3,1), box-shadow .28s;
+      border-right:6px solid var(--fb-blue);
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      min-height:160px;
+    }
+    .card:hover{
+      transform:translateY(-8px) scale(1.01);
+      box-shadow:0 18px 40px rgba(16,24,40,0.12);
+    }
+    .badge{
+      position:absolute;
+      left:12px;
+      top:12px;
+      background:linear-gradient(90deg,var(--fb-blue),#0f62fe);
+      color:#fff;
+      padding:6px 10px;
+      border-radius:999px;
+      font-weight:700;
+      font-size:13px;
+      box-shadow:0 6px 18px rgba(24,119,242,0.18);
+    }
+    .card h3{margin:0 0 10px 0;font-size:16px}
+    .card ul{padding-right:16px;margin:0 0 8px 0}
+    .price{font-weight:800;color:#e11d48;font-size:15px;margin-top:6px}
+    .actions{
+      display:flex;
+      gap:10px;
+      align-items:center;
+      margin-top:8px;
+    }
+    .wa-btn{
+      background:var(--wa-green);
+      color:#fff;
+      border:none;
+      padding:10px 12px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      box-shadow:0 8px 22px rgba(37,211,102,0.18);
+      display:inline-flex;
+      gap:8px;
+      align-items:center;
+    }
+    .addons{
+      margin-top:18px;
+      background:#fff9e6;
+      padding:14px;
+      border-radius:12px;
+      border-right:6px solid var(--accent);
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:12px;
+    }
+    .addons ul{margin:0;padding-right:12px}
+    footer{
+      text-align:center;
+      margin-top:18px;
+      color:#6b7280;
+      font-size:13px;
+    }
+    /* small animation */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+      100% { transform: translateY(0px); }
+    }
+    .badge{ animation: float 5s ease-in-out infinite; }
+    @media (max-width:640px){
+      .container{ padding:18px; }
+      header h1{ font-size:16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container" role="main" aria-labelledby="main-title">
+    <header>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" alt="facebook logo">
+      <h1 id="main-title">خدمة احترافية: إنشاء حسابات Facebook Marketplace</h1>
+      <div class="credit">created by ou7 services FBM</div>
+    </header>
+
+    <p class="subtitle">🔐 حسابات جاهزة – إعلانات مفعّلة + تطبيقات مرفقة</p>
+
+    <section aria-label="الباقات" class="grid" id="packages">
+      <article class="card" data-pack="باقة فردية">
+        <div>
+          <div class="badge">1</div>
+          <h3>1️⃣ باقة فردية</h3>
+          <ul>
+            <li>🔹 حساب واحد يحتوي على 1000 إعلان جاهز للنشر</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">💰 200 درهم</div>
+          <div class="actions">
+            <a class="wa-btn" href="#" data-phone="+212708796564" data-packname="باقة فردية">تواصل عبر واتساب</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-pack="باقة ثلاثية">
+        <div>
+          <div class="badge">3</div>
+          <h3>3️⃣ باقة ثلاثية</h3>
+          <ul>
+            <li>🔹 3 حسابات – كل واحد فيه 1000 إعلان</li>
+            <li>🔹 مرفقة بـ 3 تطبيقات Messenger</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">💰 500 درهم</div>
+          <div class="actions">
+            <a class="wa-btn" href="#" data-phone="+212708796564" data-packname="باقة ثلاثية">تواصل عبر واتساب</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-pack="باقة البيزنس">
+        <div>
+          <div class="badge">5</div>
+          <h3>5️⃣ باقة البيزنس</h3>
+          <ul>
+            <li>🔹 5 حسابات – كل واحد فيه 500 إعلان</li>
+            <li>🔹 مرفقة بـ 5 تطبيقات Messenger و 5 تطبيقات Facebook</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">💰 500 درهم</div>
+          <div class="actions">
+            <a class="wa-btn" href="#" data-phone="+212708796564" data-packname="باقة البيزنس">تواصل عبر واتساب</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-pack="باقة برو ماكس">
+        <div>
+          <div class="badge">10</div>
+          <h3>🔟 باقة برو ماكس</h3>
+          <ul>
+            <li>🔹 10 حسابات – كل واحد فيه 500 إعلان</li>
+            <li>🔹 مرفقة بـ 10 تطبيقات Messenger و 10 تطبيقات Facebook</li>
+          </ul>
+        </div>
+        <div>
+          <div class="price">💰 1000 درهم</div>
+          <div class="actions">
+            <a class="wa-btn" href="#" data-phone="+212708796564" data-packname="باقة برو ماكس">تواصل عبر واتساب</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="addons" aria-label="الإضافات">
+      <div>
+        <h4 style="margin:0 0 6px 0;">🧩 إضافات اختيارية</h4>
+        <ul style="margin:0;padding-right:12px;">
+          <li>📲 باقة 10 تطبيقات Messenger: 100 درهم</li>
+          <li>📘 باقة 10 تطبيقات Facebook: 100 درهم</li>
+        </ul>
+      </div>
+      <div>
+        <a class="wa-btn" href="#" data-phone="+212708796564" data-packname="استفسار عام">تواصل عبر واتساب</a>
+      </div>
+    </div>
+
+    <footer>
+      <div style="font-size:12px;color:var(--fb-blue);margin-bottom:6px;">created by ou7 services FBM</div>
+      تظهر الأسعار بالدرهم المغربي. تواصل معنا عبر واتساب للطلب أو للاستفسار.
+    </footer>
+  </div>
+
+  <script>
+    // Helper to create whatsapp link with Arabic + French prefilled message and selected pack
+    function buildWaLink(phone, packName) {
+      var base = 'https://wa.me/' + phone.replace('+','');
+      var msg_ar = 'السلام عليكم، بغيت نستفسر على ' + packName + ' Facebook Marketplace.';
+      var msg_fr = 'Bonjour, je veux des infos sur le ' + packName + ' Facebook Marketplace.';
+      var full = msg_ar + ' / ' + msg_fr;
+      return base + '?text=' + encodeURIComponent(full);
+    }
+
+    // Attach behavior to all wa-btn links
+    document.querySelectorAll('.wa-btn').forEach(function(a){
+      a.addEventListener('click', function(e){
+        var phone = this.getAttribute('data-phone') || '+212708796564';
+        var pack = this.getAttribute('data-packname') || 'خدمة Facebook Marketplace';
+        var href = buildWaLink(phone, pack);
+        // open in new tab
+        window.open(href, '_blank', 'noopener');
+        e.preventDefault();
+      });
+    });
+  </script>
+</body>
+</html>
